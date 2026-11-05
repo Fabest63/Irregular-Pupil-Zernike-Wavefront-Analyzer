@@ -2,7 +2,7 @@
 MATLAB numerical suite developed for my BSc Thesis in Physics (in collaboration with **University of La Laguna** & **Wooptix**). This project addresses the loss of peripheral optical information and modal cross-talk that occurs when standard Zernike polynomials—orthogonal only over the unit disk—are applied to realistic, non-circular biological pupils.
 
 ## Key Mathematical & Numerical Features
-1. **High-Resolution Biological Pupil Synthesis (`generate_irregular_pupil.m`)**: Models an $800 \times 800$ spatial grid incorporating elliptical tilt (cos(2 $\theta$ - \pi/6)), nasal decentration asymmetry, iris sphincter harmonic folds, and periodic cubic spline interpolation of stochastic pupillary ruff micro-irregularities.
+1. **High-Resolution Biological Pupil Synthesis (`generate_irregular_pupil.m`)**: Models an $800 \times 800$ spatial grid incorporating elliptical tilt (cos(2$\theta$ - $\pi$/6)), nasal decentration asymmetry, iris sphincter harmonic folds, and periodic cubic spline interpolation of stochastic pupillary ruff micro-irregularities.
 2. **Stochastic Wavefront Generation (`create_virtual_eye.m`)**: Synthesizes realistic ocular wavefronts combining lower-order (Defocus, Astigmatism) and higher-order (Coma, Spherical) OSA Zernike aberrations weighted via scaled Gaussian distributions.
 3. **Explicit Gram-Schmidt Orthonormalization & Clinical Diopter Conversion (`analyze_virtual_eye.m` & `analyze_virtual_eye_circumscribed.m`)**:
    - Computes the first 15 OSA Zernike modes (up to 4th radial order).
