@@ -1,4 +1,4 @@
-% PROGRAM 5: Analyze Virtual Eye via Diffeomorphism (Radial Warping)
+% PROGRAM 5: Analyze Virtual Eye via Radial Warping
 function analyze_virtual_eye_diffeomorphism()
     % 1. Load Data
     [file, path] = uigetfile('*.mat', 'Select the virtual eye file');
